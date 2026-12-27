@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>श्री हालसिद्धनाथ सुगंधालय</title>
+<style>
+body {
+  font-family: Arial;
+  background: #fff8e8;
+  text-align: center;
+  margin: 0;
+}
+header {
+  background: #7b250d;
+  color: white;
+  padding: 25px;
+}
+.product {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 12px;
+}
+button {
+  background: #16803c;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>श्री हालसिद्धनाथ सुगंधालय</h1>
+<p>श्री हालसिद्धनाथ प्रसन्न</p>
+<p>शुद्ध एवं सुगंधित अगरबत्ती</p>
+</header>
+
+<div class="product">
+<h2>सुगंधित अगरबत्ती</h2>
+<h3>100 ग्राम - ₹70</h3>
+<button onclick="order('100 ग्राम',70)">
+ऑर्डर करें
+</button>
+</div>
+
+<div class="product">
+<h2>सुगंधित अगरबत्ती</h2>
+<h3>250 ग्राम - ₹149</h3>
+<button onclick="order('250 ग्राम',149)">
+ऑर्डर करें
+</button>
+</div>
+
+<script>
+function order(product, price) {
+  let message = "मुझे " + product +
+  " अगरबत्ती चाहिए। कीमत ₹" + price;
+  let phone = "91+ 9986315063";
+  window.open(
+    "https://wa.me/" + phone +
+    "?text=" + encodeURIComponent(message)
+  );
+}
+</script>
+
+</body>
+</html>
